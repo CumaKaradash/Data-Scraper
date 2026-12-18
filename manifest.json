@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Data Scraper Lite",
+  "version": "1.0",
+  "description": "A lightweight tool that scrapes product data from e-commerce sites and downloads it as CSV.",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icon.svg"
+  },
+  "icons": {
+    "16": "icon.svg",
+    "48": "icon.svg",
+    "128": "icon.svg"
+  }
+}

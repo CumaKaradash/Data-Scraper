@@ -2,6 +2,8 @@
 
 A lightweight scraping tool that automatically extracts product information (name, price, image, link) from e-commerce sites (Amazon, Trendyol, etc.) and downloads it as an Excel-compatible CSV file.
 
+<img src="docs/screenshot.png" alt="Product Scraper popup" width="360">
+
 ## Features
 
 - **Multi-Platform Support:**
@@ -25,3 +27,7 @@ A lightweight scraping tool that automatically extracts product information (nam
 2. Click the extension icon.
 3. Press the **"Scrape"** button.
 4. Once the data is collected, a `products_[timestamp].csv` file downloads automatically.
+
+## License
+
+[MIT](LICENSE)
